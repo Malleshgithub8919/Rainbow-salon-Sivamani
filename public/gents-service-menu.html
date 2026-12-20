@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore gents’ haircut, styling, grooming and salon service prices at Rainbow Luxury Unisex Salon & Spa in Jangareddygudem.">
+  <title>Gents Salon Services &amp; Prices | Rainbow Jangareddygudem</title>
+  <style>
+    :root {
+      --teal:#075968; --teal-deep:#064954; --orange:#f18a38; --gold:#dfbd65;
+      --yellow:#ffe06a; --ink:#16333a; --paper:#fffdf8; --muted:#547078;
+    }
+    * { box-sizing:border-box; }
+    html { background:#e9e9e9; }
+    body {
+      width:210mm; min-height:297mm; margin:18px auto; padding:7mm;
+      color:var(--ink); background:var(--paper);
+      font-family:Arial, Helvetica, sans-serif; font-size:7.15pt; line-height:1.2;
+      box-shadow:0 12px 40px #0002;
+    }
+    .poster {
+      min-height:283mm; padding:5mm; overflow:hidden; position:relative;
+      background:var(--teal); color:#fff; border-radius:4mm;
+    }
+    .top {
+      min-height:48mm; display:grid; grid-template-columns:1fr 88mm; gap:5mm;
+      align-items:center; padding:1mm 1mm 4mm;
+    }
+    .identity img { display:block; width:42mm; height:auto; }
+    .title { margin:3mm 0 1mm; color:#fff; font:700 22pt/1 Georgia,serif; letter-spacing:.2px; }
+    .subtitle { margin:0; color:#d5e9e9; font-size:7pt; letter-spacing:.55px; }
+    .price-legend { display:flex; flex-wrap:wrap; gap:2mm; margin-top:3mm; }
+    .tag {
+      display:inline-block; padding:1.5mm 2.2mm; border-radius:5mm;
+      background:var(--yellow); color:#382b08; font-size:5.5pt;
+      font-weight:800; letter-spacing:.45px; white-space:nowrap;
+    }
+    .photos { display:grid; grid-template-columns:1fr 1fr; gap:2mm; }
+    .photo {
+      height:18mm; overflow:hidden; border:1.3mm solid var(--orange);
+      border-radius:4mm; background:#174c54;
+    }
+    .photo img { width:100%; height:100%; display:block; object-fit:cover; }
+    .photo:nth-child(2) img { object-position:center 38%; }
+    .photo:nth-child(4) img { object-position:center 30%; }
+    .photo-note { display:none; }
+    .gold-rule { height:1px; margin:0 0 3mm; border:0; background:var(--gold); }
+    .columns { display:grid; grid-template-columns:1fr 1fr; gap:4mm; align-items:start; }
+    .column { min-width:0; }
+    .menu-section {
+      margin:0 0 2.6mm; padding:0 2mm 1.4mm; border:1px solid #dfbd6590;
+      border-radius:2.4mm; background:var(--paper); color:var(--ink);
+      break-inside:avoid;
+    }
+    .section-title {
+      display:flex; align-items:center; gap:1.5mm; min-height:6mm;
+      margin:0 -2mm 1mm; padding:1.2mm 2mm;
+      border-radius:2.2mm 2.2mm 0 0; background:var(--teal-deep);
+      color:#fff; font-size:7.4pt; font-weight:800; letter-spacing:.38px;
+    }
+    .section-title b {
+      width:4.2mm; height:4.2mm; display:grid; place-items:center;
+      border-radius:50%; background:var(--orange); color:#fff; font-size:6pt;
+    }
+    .subhead {
+      margin:1.4mm 0 .4mm; padding-bottom:.5mm; border-bottom:1px solid #dfbd65;
+      color:#9b6629; font-size:5.6pt; font-weight:800; letter-spacing:.7px;
+      text-transform:uppercase;
+    }
+    .price-head,.item {
+      display:grid; grid-template-columns:minmax(0,1fr) 21mm 21mm; gap:1mm;
+      align-items:center;
+    }
+    .price-head { margin:0 0 .7mm; }
+    .price-head span { text-align:center; }
+    .price-head .tag { padding:1mm .5mm; font-size:4.5pt; border-radius:2mm; }
+    .item {
+      min-height:3.2mm; padding:.22mm 0; border-bottom:1px solid #16333a12;
+      font-size:6.35pt;
+    }
+    .item:last-child { border-bottom:0; }
+    .name { padding-right:1mm; }
+    .price { text-align:center; font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums; }
+    .group-note { color:var(--muted); font-size:5.4pt; font-weight:400; }
+    .double-prices { font-size:5.55pt; letter-spacing:-.1px; }
+    .footer {
+      display:flex; align-items:center; justify-content:space-between; gap:3mm;
+      margin-top:0; padding:2mm 1mm 0; border-top:1px solid var(--gold);
+      color:#f7eac5; font-size:6pt;
+    }
+    .tagline { color:#fff; font-size:8pt; font-weight:700; letter-spacing:.25px; }
+    .tagline span { color:var(--yellow); }
+    .footer-contact { text-align:right; line-height:1.45; }
+    @media screen and (max-width:760px) {
+      body { width:100%; min-height:100vh; margin:0; padding:12px; box-shadow:none; }
+      .poster { min-height:0; padding:15px; border-radius:12px; }
+      .top { grid-template-columns:1fr; gap:16px; }
+      .photos { grid-row:2; }
+      .columns { grid-template-columns:1fr; }
+      .photo { height:28vw; max-height:150px; border-width:5px; border-radius:12px; }
+      .title { font-size:28pt; }
+      .columns { gap:8px; }
+      .menu-section { padding:0 7px 5px; margin-bottom:8px; border-radius:8px; }
+      .section-title { margin:0 -7px 4px; padding:5px 7px; border-radius:7px 7px 0 0; }
+      .price-head,.item { grid-template-columns:minmax(0,1fr) 58px 58px; gap:2px; }
+      .price-head .tag { font-size:5px; }
+      .item { min-height:18px; font-size:6.35pt; }
+      .footer { align-items:flex-start; }
+      .footer-contact { max-width:42%; }
+    }
+    @page { size:A4 portrait; margin:0; }
+    @media print {
+      html,body { width:210mm; height:297mm; margin:0; padding:0; background:#fff; }
+      body { box-shadow:none; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+      .poster { width:210mm; height:297mm; min-height:0; padding:7mm; border-radius:0; }
+      .top { height:48mm; }
+      .menu-section { break-inside:avoid; }
+      a { color:inherit; text-decoration:none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <header class="top">
+      <div>
+        <div class="identity"><img src="images/rainbow-logo.webp" alt="Rainbow Luxury Unisex Salon &amp; Spa"></div>
+        <h1 class="title">GENTS MENU</h1>
+        <p class="subtitle">MEN'S GROOMING · HAIR · SKIN · SPA</p>
+        <div class="price-legend"><span class="tag">REGULAR PRICE</span><span class="tag">MEMBER PRICE · SAVE 20%</span></div>
+      </div>
+      <div class="photos" aria-label="Men's grooming photography">
+        <div class="photo"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Professional haircut and styling"></div>
+        <div class="photo"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Barber trimming a beard"></div>
+        <div class="photo"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Relaxing head and body spa"></div>
+        <div class="photo"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=500&amp;q=85" alt="Confident men's grooming portrait"></div>
+      </div>
+    </header>
+    <hr class="gold-rule">
+    <div class="columns">
+      <div class="column">
+        <section class="menu-section">
+          <h2 class="section-title"><b>01</b> HAIRCUT &amp; BEARD</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <div class="item"><span class="name">Classic Haircut (with hair wash)</span><span class="price">₹200</span><span class="price">₹160</span></div>
+          <div class="item"><span class="name">Trendy Haircut (with hair wash)</span><span class="price">₹250</span><span class="price">₹200</span></div>
+          <div class="item"><span class="name">Kids Haircut</span><span class="price">₹150</span><span class="price">₹120</span></div>
+          <div class="item"><span class="name">Hair Wash &amp; Blow Dry</span><span class="price">₹100</span><span class="price">₹80</span></div>
+          <div class="item"><span class="name">Moustache Styling</span><span class="price">₹50</span><span class="price">₹40</span></div>
+          <div class="item"><span class="name">Beard Trim &amp; Shape</span><span class="price">₹100</span><span class="price">₹80</span></div>
+          <div class="item"><span class="name">Clean Shave</span><span class="price">₹100</span><span class="price">₹80</span></div>
+          <div class="item"><span class="name">Moustache Colour</span><span class="price">₹50</span><span class="price">₹40</span></div>
+          <div class="item"><span class="name">Beard Colour (Basic)</span><span class="price">₹250</span><span class="price">₹200</span></div>
+          <div class="item"><span class="name">Beard Colour (Premium)</span><span class="price">₹350</span><span class="price">₹280</span></div>
+          <div class="item"><span class="name">Beard Oil Massage</span><span class="price">₹100</span><span class="price">₹80</span></div>
+          <div class="item"><span class="name">Beard Spa</span><span class="price">₹300</span><span class="price">₹240</span></div>
+          <div class="item"><span class="name">Beard Wash</span><span class="price">₹50</span><span class="price">₹40</span></div>
+        </section>
+        <section class="menu-section">
+          <h2 class="section-title"><b>02</b> HAIR STYLING &amp; TREATMENTS</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <div class="item"><span class="name">Ironing / Curls / Crimping <small class="group-note">each</small></span><span class="price">₹800</span><span class="price">₹640</span></div>
+          <div class="item"><span class="name">Hair Spa</span><span class="price">₹1,000</span><span class="price">₹800</span></div>
+          <div class="item"><span class="name">Anti-Dandruff Fix</span><span class="price">₹1,200</span><span class="price">₹960</span></div>
+          <div class="item"><span class="name">Power Mix Treatment</span><span class="price">₹1,500</span><span class="price">₹1,200</span></div>
+          <div class="item"><span class="name">Smoothing / Keratin / Botox</span><span class="price">₹2,000–5,000</span><span class="price">₹1,600–4,000</span></div>
+          <div class="item"><span class="name">Nanoplastia</span><span class="price">₹3,000–6,000</span><span class="price">₹2,400–4,800</span></div>
+        </section>
+        <section class="menu-section">
+          <h2 class="section-title"><b>03</b> HAIR COLOURING</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <p class="subhead">Basic</p>
+          <div class="item"><span class="name">Root Touch Up</span><span class="price">₹200</span><span class="price">₹160</span></div>
+          <div class="item"><span class="name">Global</span><span class="price">₹400</span><span class="price">₹320</span></div>
+          <p class="subhead">Premium</p>
+          <div class="item"><span class="name">Root Touch Up</span><span class="price">₹300</span><span class="price">₹240</span></div>
+          <div class="item"><span class="name">Global</span><span class="price">₹800</span><span class="price">₹640</span></div>
+          <p class="subhead">Advanced</p>
+          <div class="item"><span class="name">Root Touch Up</span><span class="price">₹500</span><span class="price">₹400</span></div>
+          <div class="item"><span class="name">Global</span><span class="price">₹1,200</span><span class="price">₹960</span></div>
+          <p class="subhead">Highlights</p>
+          <div class="item"><span class="name">Per Streak</span><span class="price">₹150</span><span class="price">₹120</span></div>
+          <div class="item"><span class="name">Classic</span><span class="price">₹1,000</span><span class="price">₹800</span></div>
+          <div class="item"><span class="name">Slicing &amp; Waving</span><span class="price">₹1,500</span><span class="price">₹1,200</span></div>
+          <div class="item"><span class="name">Global</span><span class="price">₹2,000</span><span class="price">₹1,600</span></div>
+        </section>
+        <section class="menu-section">
+          <h2 class="section-title"><b>04</b> HEAD &amp; BODY MASSAGE</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <p class="subhead">Head Massage</p>
+          <div class="item"><span class="name">Basic Oil</span><span class="price">₹200</span><span class="price">₹160</span></div>
+          <div class="item"><span class="name">Premium Oil</span><span class="price">₹250</span><span class="price">₹200</span></div>
+          <div class="item"><span class="name">Hot Oil Therapy</span><span class="price">₹400</span><span class="price">₹320</span></div>
+          <div class="item"><span class="name">Aroma Therapy</span><span class="price">₹500</span><span class="price">₹400</span></div>
+          <div class="item"><span class="name">Back / Foot / Hands Massage <small class="group-note">each</small></span><span class="price">₹700</span><span class="price">₹560</span></div>
+          <div class="item"><span class="name">Half Body</span><span class="price">₹1,200</span><span class="price">₹960</span></div>
+          <div class="item"><span class="name">Swedish / Deep Tissue / Body Scrub &amp; Glow <small class="group-note">each</small></span><span class="price">₹2,000</span><span class="price">₹1,600</span></div>
+          <div class="item"><span class="name">Aroma Therapy</span><span class="price">₹2,500</span><span class="price">₹2,000</span></div>
+          <div class="item"><span class="name">Full Body Polishing</span><span class="price">₹3,000</span><span class="price">₹2,400</span></div>
+          <div class="item"><span class="name">Steam &amp; Shower</span><span class="price">₹500</span><span class="price">₹400</span></div>
+        </section>
+      </div>
+      <div class="column">
+        <section class="menu-section">
+          <h2 class="section-title"><b>05</b> FACIALS &amp; CLEAN UP</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <p class="subhead">Facials</p>
+          <div class="item"><span class="name">Fruit</span><span class="price">₹1,000</span><span class="price">₹800</span></div>
+          <div class="item"><span class="name">Herbal / Silver</span><span class="price">₹1,200</span><span class="price">₹960</span></div>
+          <div class="item"><span class="name">Wine</span><span class="price">₹1,500</span><span class="price">₹1,200</span></div>
+          <div class="item"><span class="name">Gold / Diamond</span><span class="price">₹1,800</span><span class="price">₹1,440</span></div>
+          <div class="item"><span class="name">Pearl</span><span class="price">₹2,000</span><span class="price">₹1,600</span></div>
+          <div class="item"><span class="name">Luxury / Anti-Ageing / Vitamin C</span><span class="price">₹2,500</span><span class="price">₹2,000</span></div>
+          <div class="item"><span class="name">O3+</span><span class="price">₹3,000</span><span class="price">₹2,400</span></div>
+          <div class="item"><span class="name">Hydra</span><span class="price">₹5,000</span><span class="price">₹4,000</span></div>
+          <p class="subhead">Clean Up</p>
+          <div class="item"><span class="name">Basic</span><span class="price">₹600</span><span class="price">₹480</span></div>
+          <div class="item"><span class="name">Fruit Glow</span><span class="price">₹700</span><span class="price">₹560</span></div>
+          <div class="item"><span class="name">Anti-Tan</span><span class="price">₹800</span><span class="price">₹640</span></div>
+          <div class="item"><span class="name">Acne / Oily</span><span class="price">₹800</span><span class="price">₹640</span></div>
+          <div class="item"><span class="name">Instant Glow / Party</span><span class="price">₹1,000</span><span class="price">₹800</span></div>
+        </section>
+        <section class="menu-section">
+          <h2 class="section-title"><b>06</b> DE-TAN · BASIC / PREMIUM</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <p class="subhead">Basic / Premium pricing per service · shown in that order</p>
+          <div class="item"><span class="name">Face &amp; Neck</span><span class="price double-prices">₹400 / 600</span><span class="price double-prices">₹320 / 480</span></div>
+          <div class="item"><span class="name">Half Hands</span><span class="price double-prices">₹600 / 800</span><span class="price double-prices">₹480 / 640</span></div>
+          <div class="item"><span class="name">Full Hands</span><span class="price double-prices">₹800 / 1,000</span><span class="price double-prices">₹640 / 800</span></div>
+          <div class="item"><span class="name">Under Arms</span><span class="price double-prices">₹200 / 300</span><span class="price double-prices">₹160 / 240</span></div>
+          <div class="item"><span class="name">Half Legs</span><span class="price double-prices">₹800 / 1,000</span><span class="price double-prices">₹640 / 800</span></div>
+          <div class="item"><span class="name">Full Legs</span><span class="price double-prices">₹1,000 / 1,200</span><span class="price double-prices">₹800 / 960</span></div>
+          <div class="item"><span class="name">Full Front / Full Back</span><span class="price double-prices">₹800 / 1,000</span><span class="price double-prices">₹640 / 800</span></div>
+          <div class="item"><span class="name">Full Body</span><span class="price double-prices">₹3,000 / 4,000</span><span class="price double-prices">₹2,400 / 3,200</span></div>
+        </section>
+        <section class="menu-section">
+          <h2 class="section-title"><b>07</b> MANICURE &amp; PEDICURE</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <p class="subhead">Manicure</p>
+          <div class="item"><span class="name">Basic</span><span class="price">₹600</span><span class="price">₹480</span></div>
+          <div class="item"><span class="name">Spa</span><span class="price">₹800</span><span class="price">₹640</span></div>
+          <div class="item"><span class="name">Crystal / Anti-Tan</span><span class="price">₹1,000</span><span class="price">₹800</span></div>
+          <div class="item"><span class="name">O3+ Luxury</span><span class="price">₹1,200</span><span class="price">₹960</span></div>
+          <p class="subhead">Pedicure</p>
+          <div class="item"><span class="name">Basic</span><span class="price">₹800</span><span class="price">₹640</span></div>
+          <div class="item"><span class="name">Spa</span><span class="price">₹1,000</span><span class="price">₹800</span></div>
+          <div class="item"><span class="name">Crystal / Anti-Tan</span><span class="price">₹1,200</span><span class="price">₹960</span></div>
+          <div class="item"><span class="name">O3+ Luxury</span><span class="price">₹1,500</span><span class="price">₹1,200</span></div>
+        </section>
+        <section class="menu-section">
+          <h2 class="section-title"><b>08</b> GROOM MAKEUP &amp; SPECIAL</h2>
+          <div class="price-head"><span></span><span class="tag">REGULAR</span><span class="tag">MEMBER</span></div>
+          <div class="item"><span class="name">Traditional Groom Makeup</span><span class="price">₹3,000</span><span class="price">₹2,400</span></div>
+          <div class="item"><span class="name">HD Groom Makeup</span><span class="price">₹5,000</span><span class="price">₹4,000</span></div>
+          <div class="item"><span class="name">Air Brush Makeup</span><span class="price">₹7,000</span><span class="price">₹5,600</span></div>
+          <div class="item"><span class="name">Hair Styling</span><span class="price">₹1,000</span><span class="price">₹800</span></div>
+          <div class="item"><span class="name">Ear Piercing · Single / Both</span><span class="price double-prices">₹300 / 500</span><span class="price double-prices">₹240 / 400</span></div>
+          <div class="item"><span class="name">Nose Piercing</span><span class="price">₹300</span><span class="price">₹240</span></div>
+          <p class="subhead">Wart Removal</p>
+          <div class="item"><span class="name">Per wart</span><span class="price double-prices">₹150–200</span><span class="price double-prices">₹120–160</span></div>
+          <div class="item"><span class="name">Full Face &amp; Neck</span><span class="price">₹2,000</span><span class="price">₹1,600</span></div>
+          <div class="item"><span class="name">Full Body</span><span class="price">₹3,000</span><span class="price">₹2,400</span></div>
+        </section>
+      </div>
+    </div>
+    <footer class="footer">
+      <div><div class="tagline">మీ స్టైల్… <span>మా కేర్!</span></div><div>Your style, our care.</div></div>
+      <div class="footer-contact">Aswaraopeta Road, opposite HP Petrol Bunk, Jangareddygudem<br>Open daily · 7:00 AM – 10:00 PM<br>Call / WhatsApp · 096407 37233</div>
+    </footer>
+  </main>
+</body>
+</html>

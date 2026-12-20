@@ -1,0 +1,78 @@
+.contact-page-hero {
+  display: block;
+  min-height: 0;
+  padding: 0;
+}
+
+.contact-page-hero-content {
+  display: grid;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.contact-banner-viewport {
+  width: 100%;
+  overflow: hidden;
+  aspect-ratio: 2172 / 724;
+  background: #090909;
+}
+
+.contact-banner-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transition: transform .6s ease;
+}
+
+.contact-banner-slide {
+  position: relative;
+  display: block;
+  flex: 0 0 100%;
+  width: 100%;
+  min-width: 100%;
+  height: 100%;
+  max-width: none;
+}
+
+.contact-banner-slide-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border: 0;
+  box-shadow: none;
+  background: #090909;
+}
+
+.contact-banner-book-link {
+  position: absolute;
+  top: 80%;
+  left: 74%;
+  width: 24%;
+  height: 16%;
+  border-radius: 999px;
+}
+
+.contact-banner-book-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .contact-page-hero {
+    padding: 0;
+  }
+
+  .contact-banner-book-link {
+    top: 65%;
+    height: 35%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-banner-track {
+    transition: none;
+  }
+}

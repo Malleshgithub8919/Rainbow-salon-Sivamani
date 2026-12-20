@@ -1,0 +1,11 @@
+:root {
+  --ivory:#FAF8F5; --cream:#F3EEE8; --blush:#EBCFD0; --lavender:#DCD5EE;
+  --gold:#C5A46D; --charcoal:#29262A; --white:#fff; --muted:#716A70;
+  --border:rgba(41,38,42,.12); --shadow:0 18px 50px rgba(41,38,42,.09);
+  --heading:'Playfair Display', Georgia, serif; --body:'Poppins', sans-serif;
+  --header-height:82px;
+}
+:root[data-theme="dark"] {
+  --ivory:#1F1D20; --cream:#28252A; --charcoal:#F7F3F0; --white:#232126;
+  --muted:#BBB4BA; --border:rgba(255,255,255,.12); --shadow:0 18px 50px rgba(0,0,0,.22);
+}

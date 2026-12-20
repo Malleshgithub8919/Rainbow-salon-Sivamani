@@ -1,0 +1,550 @@
+@media(max-width:768px){
+  :root{--header-height:70px}.container,.nav-shell{width:min(100% - 28px,1180px)}.nav-shell{position:relative}.brand strong{font-size:.72rem}.brand small{font-size:.42rem}.brand-mark{width:38px;height:38px}.nav-book{display:none}.menu-button{display:grid}.nav-links{position:absolute;left:-14px;right:-14px;top:70px;background:var(--ivory);border-bottom:1px solid var(--border);display:none;flex-direction:column;padding:18px 14px 28px;gap:4px}.nav-links.open{display:flex}.nav-links a{padding:12px}.nav-links a.active:after{display:none}.section{padding:74px 0}.menu-poster-links{grid-template-columns:1fr;gap:18px;margin-bottom:36px;padding:22px}.poster-link-actions{display:grid;grid-template-columns:1fr 1fr}.poster-link-actions .button{padding:10px 8px;font-size:.62rem}.hero-section{min-height:auto;padding:60px 0}.hero-grid{grid-template-columns:1fr}.hero-copy{padding:0}.hero-copy h1{font-size:clamp(3.2rem,16vw,5.2rem)}.hero-copy p{font-size:.98rem}.hero-actions{flex-wrap:wrap}.hero-actions .button{flex:1}.hero-trust{gap:12px}.hero-image-wrap{height:430px;margin-top:45px}.hero-badge{left:10px;bottom:-18px}.section-heading{margin-bottom:38px}.service-grid,.menu-grid,.testimonials,.why-grid,.editorial-grid,.hours-grid,.contact-grid,.value-grid{grid-template-columns:1fr}.why-grid,.editorial-grid{gap:35px}.why-grid img,.editorial-grid img{height:380px}.testimonials article{padding:26px}.hours-grid{gap:35px}.booking-panel{padding:28px}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-bottom{gap:15px;flex-direction:column}.floating-whatsapp{width:54px;height:54px}.page-hero{min-height:260px}.stats-grid{gap:25px}.stats-grid strong{font-size:3rem}.gallery-grid{columns:2}.contact-grid{gap:35px}.contact-form{padding:24px}.map-wrap{height:330px;margin-top:45px}.booking-layout{grid-template-columns:1fr}.booking-progress{display:flex;overflow-x:auto;border-right:0;border-bottom:1px solid var(--border);padding:12px}.booking-progress div{flex:0 0 auto;padding:8px}.booking-progress b{display:none}.booking-panel-main{padding:24px}.choice-grid{grid-template-columns:1fr}.time-grid{grid-template-columns:repeat(3,1fr)}.booking-actions{flex-wrap:wrap}.review-grid{grid-template-columns:1fr}.review-services{flex-direction:column}.lightbox-nav.prev{left:8px}.lightbox-nav.next{right:8px}.lightbox figure{width:82vw}
+}
+@media(max-width:425px){
+  :root{--header-height:64px}
+  h1{font-size:2.8rem}
+  .nav-links{top:64px;max-height:calc(100svh - 64px);overflow-y:auto}
+  .nav-shell{height:64px}
+  .brand-logo:not(.footer-brand-logo){width:52px;height:52px}
+  .hero-copy h1{font-size:clamp(2.55rem,12vw,3.1rem)}
+  .hero-actions{display:grid;grid-template-columns:1fr}
+  .hero-actions .button{width:100%}
+  .hero-image-wrap{height:clamp(260px,82vw,330px)}
+  .hero-badge{left:8px;max-width:calc(100% - 16px)}
+  .service-grid,.menu-grid{grid-template-columns:1fr}
+  .gallery-grid{columns:1}
+  .gallery-filters{justify-content:flex-start}
+  .gallery-filters button{font-size:.72rem;min-height:44px}
+  .choice-grid,.review-grid{grid-template-columns:1fr}
+  .choice{min-height:105px}
+  .period-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .period-grid button,.time-grid button{min-height:44px;padding-inline:6px}
+  .time-grid{grid-template-columns:repeat(2,1fr)}
+  .booking-progress div{padding:5px}
+  .booking-panel-main h2{font-size:2.1rem}
+  .total-row{align-items:flex-start}
+  .review-services{flex-direction:column;gap:8px}
+  .booking-actions .button{width:100%}
+  .floating-whatsapp span{display:none}
+  .floating-whatsapp,.floating-call{right:14px}
+  .home-location-map,.home-location-map iframe{min-height:280px}
+  .home-location-directions{width:100%}
+  .why-grid img,.editorial-grid img{height:clamp(260px,82vw,340px)}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+html,
+body,
+#root {
+  min-width: 320px;
+}
+
+body {
+  overflow-x: clip;
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.section-heading h2 {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding-bottom: 16px;
+}
+
+.section-heading.left h2 {
+  margin-inline: 0;
+}
+
+.section-heading h2::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 54px;
+  height: 2px;
+  margin-inline: auto;
+  background: linear-gradient(90deg, #d6a5b9, var(--gold), #a99bd2);
+  content: '';
+}
+
+.section-heading.left h2::after {
+  right: auto;
+  margin-inline: 0;
+}
+
+.button,
+.service-card,
+.menu-card,
+.testimonials article,
+.contact-form,
+.booking-panel,
+.booking-panel-main,
+.home-service-category,
+.home-location-details,
+.home-gallery-item,
+.service-category {
+  border-radius: 12px;
+}
+
+.service-card,
+.menu-card,
+.testimonials article,
+.home-service-category,
+.home-gallery-item,
+.service-category,
+.contact-form,
+.booking-layout {
+  box-shadow: 0 12px 34px rgba(41, 38, 42, .055);
+}
+
+.service-card:hover,
+.menu-card:hover,
+.home-service-category:hover,
+.home-gallery-item:hover {
+  border-color: color-mix(in srgb, var(--gold) 55%, var(--border));
+}
+
+.home-gallery-item,
+.home-service-category,
+.home-premium-service-card,
+.about-values-gallery figure {
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+.home-gallery-item:hover,
+.home-service-category:hover,
+.home-premium-service-card:hover,
+.about-values-gallery figure:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.home-premium-services-women {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--blush) 24%, var(--ivory)), var(--cream));
+}
+
+.home-premium-services-gents {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--lavender) 22%, var(--ivory)), var(--ivory));
+}
+
+.gallery-item {
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.gallery-item img {
+  display: block;
+}
+
+.gallery-item::after {
+  z-index: 0;
+  pointer-events: none;
+  transition: opacity .2s ease;
+}
+
+.gallery-item span {
+  z-index: 1;
+  right: 12px;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.gallery-item:hover span,
+.gallery-item:focus-visible span {
+  opacity: 1;
+}
+
+.gallery-filters button,
+.tabs button,
+.period-grid button,
+.time-grid button,
+.choice,
+.service-book-link {
+  transition: border-color .2s ease, color .2s ease, background-color .2s ease, transform .2s ease;
+}
+
+.gallery-filters button:hover,
+.tabs button:hover,
+.period-grid button:hover,
+.time-grid button:hover,
+.choice:hover {
+  border-color: var(--gold);
+}
+
+.home-service-carousel-controls button,
+.about-banner-controls button,
+.services-banner-controls button {
+  touch-action: manipulation;
+}
+
+.home-video-frame,
+.home-about-image,
+.home-location-map,
+.gallery-page-banner-image,
+.contact-banner-image,
+.about-banner-carousel,
+.services-banner-carousel {
+  border-radius: 14px;
+}
+
+.floating-whatsapp,
+.floating-call {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.floating-whatsapp:hover,
+.floating-call:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .24);
+}
+
+@media (min-width: 769px) and (max-width: 980px) {
+  .header {
+    height: 74px;
+  }
+
+  .nav-shell {
+    position: relative;
+    width: min(100% - 36px, 1180px);
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 1px);
+    right: 0;
+    display: none;
+    width: min(340px, calc(100vw - 36px));
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 0 0 12px 12px;
+    background: var(--ivory);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 10px 12px;
+  }
+
+  .nav-links a.active::after {
+    display: none;
+  }
+
+  .menu-button {
+    display: grid;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .section {
+    padding: 88px 0;
+  }
+
+  .container {
+    width: min(100% - 40px, 1180px);
+  }
+
+  .hero-image-wrap {
+    height: clamp(380px, 48vw, 500px);
+  }
+
+  .testimonials {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.1fr 1fr 1fr;
+    gap: 28px;
+  }
+
+  .home-gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: clamp(58px, 11vw, 76px) 0;
+  }
+
+  .section-heading h2 {
+    padding-bottom: 13px;
+  }
+
+  .section-heading p,
+  .lead {
+    font-size: .94rem;
+  }
+
+  .page-hero h1 {
+    overflow-wrap: anywhere;
+  }
+
+  .home-service-category-media {
+    height: clamp(220px, 63vw, 320px);
+  }
+
+  .home-service-category-copy {
+    padding: 22px;
+  }
+
+  .home-service-category-copy h3 {
+    font-size: clamp(1.45rem, 6vw, 1.8rem);
+  }
+
+  .service-category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-panel-main h2 {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+  }
+
+  .choice-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .choice {
+    min-height: 120px;
+    padding: 18px;
+  }
+
+  .choice strong {
+    font-size: clamp(1.1rem, 5vw, 1.4rem);
+  }
+
+  .service-select-list label {
+    grid-template-columns: 20px minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+
+  .service-select-list label > b {
+    max-width: 100px;
+    font-size: .75rem;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .booking-progress {
+    scrollbar-width: thin;
+  }
+
+  .gallery-grid {
+    columns: 2;
+  }
+
+  .gallery-item span {
+    right: 8px;
+    bottom: 8px;
+    left: 10px;
+    font-size: .78rem;
+  }
+
+  .gallery-item:focus-visible {
+    outline-offset: 2px;
+  }
+
+  .home-location-details .home-location-directions {
+    margin-top: 24px;
+  }
+
+  .lightbox figure {
+    width: min(82vw, 620px);
+  }
+
+  .lightbox figure img {
+    max-height: 68svh;
+  }
+}
+
+@media (max-width: 480px) {
+  .container,
+  .nav-shell {
+    width: calc(100% - 32px);
+  }
+
+  .brand-logo:not(.footer-brand-logo) {
+    width: 48px;
+    height: 48px;
+  }
+
+  .icon-button {
+    width: 40px;
+    height: 40px;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .hero-trust {
+    flex-wrap: wrap;
+  }
+
+  .hero-image-wrap {
+    height: clamp(280px, 94vw, 370px);
+  }
+
+  .home-video-frame {
+    width: min(100%, 380px);
+  }
+
+  .home-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .home-gallery-image-frame {
+    aspect-ratio: 4 / 5;
+  }
+
+  .home-gallery-item figcaption {
+    min-height: 0;
+    padding: 10px;
+    font-size: .68rem;
+  }
+
+  .contact-form {
+    padding: 22px 18px;
+  }
+
+  .contact-form h2 {
+    font-size: 1.8rem;
+  }
+
+  .booking-panel-main {
+    padding: 20px 16px;
+  }
+
+  .booking-progress {
+    gap: 4px;
+  }
+
+  .booking-progress div {
+    gap: 6px;
+  }
+
+  .booking-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .booking-actions .button {
+    width: 100%;
+    min-width: 0;
+    padding-inline: 10px;
+    font-size: .67rem;
+  }
+
+  .booking-actions .button:only-child {
+    grid-column: 1 / -1;
+  }
+
+  .service-price-heading,
+  .service-row {
+    grid-template-columns: minmax(0, 1fr) 48px 66px 26px;
+    gap: 3px;
+  }
+
+  .service-price-heading {
+    font-size: .56rem;
+  }
+
+  .service-name {
+    font-size: .68rem;
+  }
+
+  .service-rate {
+    font-size: .61rem;
+  }
+
+  .service-book-link {
+    width: 25px;
+    height: 25px;
+  }
+
+  .footer-brand-logo {
+    width: 112px;
+    height: 112px;
+  }
+
+  .floating-call {
+    bottom: 84px;
+  }
+
+  .floating-whatsapp,
+  .floating-call {
+    right: 16px;
+    width: 50px;
+    height: 50px;
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-logo:not(.footer-brand-logo) {
+    width: 42px;
+    height: 42px;
+  }
+
+  .nav-actions {
+    gap: 4px;
+  }
+
+  .booking-progress div {
+    padding-inline: 3px;
+  }
+
+  .booking-progress span {
+    width: 24px;
+    height: 24px;
+  }
+
+  .time-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-gallery-item,
+  .home-service-category,
+  .home-premium-service-card,
+  .about-values-gallery figure,
+  .floating-whatsapp,
+  .floating-call {
+    transition: none;
+  }
+
+  .home-gallery-item:hover,
+  .home-service-category:hover,
+  .home-premium-service-card:hover,
+  .about-values-gallery figure:hover,
+  .floating-whatsapp:hover,
+  .floating-call:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,296 @@
+/* Responsive polish: consistent media sizing and edge-to-edge banners. */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-width: 320px;
+  overflow-x: clip;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+/* The home hero keeps each original banner ratio so the complete artwork stays visible. */
+.home-banner-section {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  overflow: hidden;
+  background: #090909;
+}
+
+.home-banner-carousel {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--banner-aspect-ratio, 2172 / 724);
+  overflow: hidden;
+  background: #090909;
+}
+
+.home-banner-slides {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.home-banner-slide {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.home-banner-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  object-position: center;
+  background: #090909;
+}
+
+/* Full-width banners on the gallery and contact pages. */
+.contact-page-hero,
+.gallery-page-hero {
+  width: 100%;
+  overflow: hidden;
+}
+
+.contact-page-hero-content,
+.gallery-page-hero-content {
+  width: 100%;
+}
+
+.contact-banner-image,
+.gallery-page-banner-image {
+  display: block;
+  width: 100vw;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  margin-inline: calc(50% - 50vw);
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+  box-shadow: none;
+  background: #090909;
+}
+
+/* Keep page hero text and media from squeezing each other on tablet widths. */
+.about-page-banner-grid,
+.services-page-hero-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.about-banner-carousel,
+.services-banner-carousel {
+  width: min(100%, 460px);
+  max-width: 100%;
+}
+
+/* Highlight homepage content with a consistent premium frame and spacing. */
+.home-video-section,
+.home-about-section,
+.home-services-section,
+.home-testimonials-section,
+.home-gallery-section,
+.home-location-section {
+  position: relative;
+  isolation: isolate;
+}
+
+.home-video-section,
+.home-testimonials-section,
+.home-location-section {
+  background: linear-gradient(180deg, var(--ivory), var(--cream));
+}
+
+.home-about-section,
+.home-gallery-section {
+  background: var(--cream);
+}
+
+.home-service-category {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--gold) 34%, var(--border));
+  background: var(--ivory);
+}
+
+.home-service-category-media,
+.home-service-image-carousel {
+  min-width: 0;
+  overflow: hidden;
+  background: #17151a;
+}
+
+.home-service-carousel-slide img,
+.home-service-category-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-service-category-copy {
+  padding: clamp(20px, 3vw, 32px);
+}
+
+.home-service-category-copy h3 {
+  color: var(--charcoal);
+}
+
+.home-gallery-item {
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--gold) 30%, var(--border));
+  background: var(--ivory);
+}
+
+.home-gallery-image-frame {
+  overflow: hidden;
+  background: var(--cream);
+}
+
+.home-gallery-image-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.home-gallery-item:hover .home-gallery-image-frame img {
+  transform: scale(1.035);
+}
+
+.home-location-details {
+  border: 1px solid color-mix(in srgb, var(--gold) 32%, var(--border));
+  background: var(--ivory);
+  padding: clamp(22px, 4vw, 40px);
+}
+
+.home-location-map,
+.home-location-map iframe {
+  width: 100%;
+  min-width: 0;
+}
+
+.home-video-frame {
+  max-width: 100%;
+}
+
+/* Tablet */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .home-banner-carousel {
+    aspect-ratio: var(--banner-aspect-ratio, 2172 / 724);
+  }
+
+  .home-service-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .home-gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-service-category-copy {
+    padding: 22px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .home-banner-carousel {
+    aspect-ratio: var(--banner-mobile-aspect-ratio, 1365 / 768);
+  }
+
+  .home-banner-slides {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: auto;
+  }
+
+  .contact-page-hero,
+  .gallery-page-hero {
+    min-height: 0;
+    padding: 0;
+  }
+
+  .contact-page-hero-content,
+  .gallery-page-hero-content {
+    display: grid;
+    gap: 18px;
+  }
+
+  .contact-page-hero-copy,
+  .gallery-page-hero-content > div {
+    padding-inline: 16px;
+  }
+
+  .contact-banner-image,
+  .gallery-page-banner-image {
+    width: 100vw;
+    margin-inline: calc(50% - 50vw);
+    border-radius: 0;
+  }
+
+  .about-page-banner-grid,
+  .services-page-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-banner-carousel,
+  .services-banner-carousel {
+    width: min(100%, 420px);
+  }
+
+  .home-service-categories,
+  .home-location-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .home-gallery-image-frame {
+    aspect-ratio: 4 / 5;
+  }
+
+  .home-service-category-copy {
+    padding: 20px;
+  }
+
+  .home-video-frame {
+    width: min(100%, 380px);
+  }
+}
+
+@media (max-width: 360px) {
+  .home-gallery-grid {
+    gap: 9px;
+  }
+
+  .home-service-links {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-gallery-image-frame img {
+    transition: none;
+  }
+}
