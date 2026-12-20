@@ -16,7 +16,6 @@ import salonStylingChairDetail from '../assets/gallery/salon-styling-chair-detai
 import finishedHairStyle from '../assets/gallery/finished-hair-style.webp'
 import spaTowelArt from '../assets/gallery/spa-towel-art.webp'
 import spaTowelSwans from '../assets/gallery/spa-towel-swans.webp'
-import salonHairService from '../assets/gallery/salon-hair-service.webp'
 import salonProductDisplayTwo from '../assets/gallery/salon-product-display-two.webp'
 
 export const galleryItems = [
@@ -38,6 +37,5 @@ export const galleryItems = [
   { id:24, category:'Hair', title:'Finished hair style', alt:'Long layered hair after a salon styling service', image:finishedHairStyle },
   { id:25, category:'Spa', title:'Spa towel art', alt:'Decorative towel swans arranged on a spa treatment bed', image:spaTowelArt },
   { id:26, category:'Spa', title:'Paired towel swans', alt:'Black towel swans arranged together in a warmly lit spa room', image:spaTowelSwans },
-  { id:27, category:'Hair', title:'Salon hair service', alt:'Guest seated for a hair service at Rainbow salon', image:salonHairService },
   { id:28, category:'Salon Interior', title:'Salon product display', alt:'Hair and beauty products displayed inside Rainbow salon', image:salonProductDisplayTwo },
 ]
